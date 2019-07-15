@@ -14,6 +14,12 @@ npm install yarn -g
 
 #create demo server 
 vim demo_server.js
+
+Using Boilerplate pattern to create app
+
+npx create-react-app my-app
+
+yarn start
  
 /*
 
